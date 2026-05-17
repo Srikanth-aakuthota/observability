@@ -149,7 +149,7 @@ For example to query your Grafana metrics hit: `http://<host ip running grafan>:
 | Promtail| [Web](http://localhost:9080), [Metrics](http://localhost:9080/metrics) | tcp 1514 |
 | node_exporter| [Web](http://localhost:9100/), [Metrics](http://localhost:9100/metrics) | - |
 | cAdvisor| [Web](http://localhost:8080/), [Metrics](http://localhost:8080/metrics) | - |
-| snmp_exporter| [Web](http://localhost:9116/), [Metrics](http://localhost:9116/metrics) | - |
+| snmp_exporter| [Web](http://snmp-exporter:9116/), [Metrics](http://snmp-exporter:9116/metrics) | - |
 | syslog-ng| - | udp 514, tcp 601 |
 
 

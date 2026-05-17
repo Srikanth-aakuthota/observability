@@ -1,4 +1,4 @@
-Copyright sanjiv sahayam (c) 2023
+Copyright (c) Original authors
 
 All rights reserved.
 
@@ -13,7 +13,7 @@ modification, are permitted provided that the following conditions are met:
       disclaimer in the documentation and/or other materials provided
       with the distribution.
 
-    * Neither the name of sanjiv sahayam nor the names of other
+    * Neither the name of the original authors nor the names of other
       contributors may be used to endorse or promote products derived
       from this software without specific prior written permission.
 
